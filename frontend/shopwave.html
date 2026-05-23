@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopwave</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <link rel="stylesheet" href="shopwave.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <div class="bar">
+    <div class="logo">
+      <img src="logo1.png" alt="Logo">
+    </div>
+    <div class="sbox">
+      <i class="ti ti-search si"></i>
+      <input type="text" placeholder="Search products…" id="searchInput" oninput="renderShop()">
+    </div>
+    <div class="navbtns">
+      <button class="navbtn" id="wishNavBtn" onclick="openDrawer('wish')" aria-label="Wishlist">
+        <i class="ti ti-heart"></i>
+        <span class="nbadge" id="wbadge">0</span>
+      </button>
+      <button class="navbtn" id="cartNavBtn" onclick="openDrawer('cart')" aria-label="Cart">
+        <i class="ti ti-shopping-cart"></i>
+        <span class="nbadge" id="cbadge">0</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- BACKDROP -->
+  <div class="backdrop" id="backdrop" onclick="closeDrawer()"></div>
+
+  <!-- WISHLIST DRAWER -->
+  <div class="drawer" id="wishDrawer">
+    <div class="drawer-hdr">
+      <div class="drawer-title"><i class="ti ti-heart"></i> My Wishlist</div>
+      <button class="close-btn" onclick="closeDrawer()"><i class="ti ti-x"></i></button>
+    </div>
+    <div class="drawer-body" id="wishBody"></div>
+    <div class="drawer-footer" id="wishFooter"></div>
+  </div>
+
+  <!-- CART DRAWER -->
+  <div class="drawer" id="cartDrawer">
+    <div class="drawer-hdr">
+      <div class="drawer-title"><i class="ti ti-shopping-cart"></i> My Cart</div>
+      <button class="close-btn" onclick="closeDrawer()"><i class="ti ti-x"></i></button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-footer" id="cartFooter"></div>
+  </div>
+
+  <!-- OFFER SLIDER -->
+  <div class="slider-wrap">
+    <div class="slider-track" id="sliderTrack">
+      <div class="slide s0">
+        <div class="stxt"><span class="stag t0">⚡ Flash Sale</span>
+          <div class="stitle">Up to 60% off<br>on Electronics</div>
+          <div class="sdesc">Limited time. Ends tonight!</div><button class="scta c0" onclick="filterAndGo('Tech')">Shop
+            now →</button>
+        </div>
+        <div class="simg"><img
+            src="https://img.freepik.com/premium-photo/various-electronic-devices-are-spread-out-blue-background_36682-204844.jpg?w=360" alt="">
+        </div>
+      </div>
+      <div class="slide s1">
+        <div class="stxt"><span class="stag t1">🆕 New Arrivals</span>
+          <div class="stitle">Fresh Fashion<br>for Every Style</div>
+          <div class="sdesc">Trending looks this week.</div><button class="scta c1"
+            onclick="filterAndGo('Fashion')">Explore →</button>
+        </div>
+        <div class="simg"><img
+            src="https://www.shutterstock.com/image-photo/full-body-young-couple-two-600nw-2664582537.jpg" alt=""></div>
+      </div>
+      <div class="slide s2">
+        <div class="stxt"><span class="stag t2">💪 Wellness Week</span>
+          <div class="stitle">Gear Up for<br>a Healthier You</div>
+          <div class="sdesc">Sports & beauty deals.</div><button class="scta c2" onclick="filterAndGo('Sports')">Browse
+            →</button>
+        </div>
+        <div class="simg"><img
+            src="https://img.freepik.com/free-photo/top-view-composition-with-neatly-arranged-organized-sport-items_23-2150275221.jpg?semt=ais_hybrid&w=740&q=80"
+            alt=""></div>
+      </div>
+      <div class="slide s3">
+        <div class="stxt"><span class="stag t3">🏡 Home Special</span>
+          <div class="stitle">Make Your Home<br>More Beautiful</div>
+          <div class="sdesc">Handpicked décor & essentials.</div><button class="scta c3"
+            onclick="filterAndGo('Home')">Discover →</button>
+        </div>
+        <div class="simg"><img
+            src="https://voilastudio.in/voilastudio_myntra/images/product_ecomm/eCommerce_photography_homeDecor&lighting_09-01-2026%20(25).webp"
+            alt=""></div>
+      </div>
+    </div>
+  </div>
+  <div class="dots" id="dotsRow">
+    <button class="dot on" onclick="goSlide(0)"></button>
+    <button class="dot" onclick="goSlide(1)"></button>
+    <button class="dot" onclick="goSlide(2)"></button>
+    <button class="dot" onclick="goSlide(3)"></button>
+  </div>
+
+  <!-- SHOP -->
+  <div class="main">
+    <div class="shdr">
+      <div class="stitle2">Browse Categories</div>
+    </div>
+    <div class="cats">
+      <div class="cat active" id="cat-All" onclick="filterCat('All',this)"><i class="ti ti-grid-dots"></i>
+        <div class="clbl">All</div>
+      </div>
+      <div class="cat" id="cat-Fashion" onclick="filterCat('Fashion',this)"><i class="ti ti-shirt"></i>
+        <div class="clbl">Fashion</div>
+      </div>
+      <div class="cat" id="cat-Tech" onclick="filterCat('Tech',this)"><i class="ti ti-device-laptop"></i>
+        <div class="clbl">Tech</div>
+      </div>
+      <div class="cat" id="cat-Home" onclick="filterCat('Home',this)"><i class="ti ti-home"></i>
+        <div class="clbl">Home</div>
+      </div>
+      <div class="cat" id="cat-Sports" onclick="filterCat('Sports',this)"><i class="ti ti-run"></i>
+        <div class="clbl">Sports</div>
+      </div>
+      <div class="cat" id="cat-Beauty" onclick="filterCat('Beauty',this)"><i class="ti ti-sparkles"></i>
+        <div class="clbl">Beauty</div>
+      </div>
+      <div class="cat" id="cat-Books" onclick="filterCat('Books',this)"><i class="ti ti-book"></i>
+        <div class="clbl">Books</div>
+      </div>
+      <div class="cat" id="cat-Food" onclick="filterCat('Food',this)"><i class="ti ti-salad"></i>
+        <div class="clbl">Food</div>
+      </div>
+    </div>
+    <div class="shdr">
+      <div class="stitle2">All Products</div><button class="sall">View all</button>
+    </div>
+    <div class="frow">
+      <button class="chip on" onclick="filterPrice('all',this)">All</button>
+      <button class="chip" onclick="filterPrice('low',this)">Under ₹500</button>
+      <button class="chip" onclick="filterPrice('mid',this)">₹500–₹2k</button>
+      <button class="chip" onclick="filterPrice('high',this)">₹2k+</button>
+      <select class="ssel" onchange="sortMode=this.value;renderShop()">
+        <option value="default">Featured</option>
+        <option value="price-asc">Price ↑</option>
+        <option value="price-desc">Price ↓</option>
+        <option value="rating">Top rated</option>
+      </select>
+    </div>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="footer-logo">
+          <img src="logo1.png" alt="Logo">
+        </div>
+    <p>© 2026 ShopEase. All rights reserved.</p>
+
+    <div class="foot-links">    
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Support</a>
+      <a href="#">Shipping</a>
+    </div>
+
+    
+
+  </footer>
+
+  
+  <!-- Chatbot FAB -->
+  <button id="chat-fab" onclick="toggleChat()" aria-label="Open AI Assistant">
+    <i class="ti ti-message-chatbot"></i>
+    <span class="chat-fab-badge"></span>
+  </button>
+
+  <!-- Chat Window -->
+  <div id="chat-window">
+    <div class="ch-hdr">
+      <div class="ch-avatar"><i class="ti ti-sparkles"></i></div>
+      <div class="ch-hdr-info">
+        <div class="ch-name">ShopWave Assistant</div>
+        <div class="ch-status"><span class="dot"></span>Online · AI powered</div>
+      </div>
+      <button class="ch-close" onclick="toggleChat()"><i class="ti ti-x"></i></button>
+    </div>
+
+    <div class="ch-body" id="chatBody"></div>
+
+    <div class="ch-suggestions" id="chatSuggestions">
+      <button class="ch-sugg" onclick="sendSugg(this)">Best deals today?</button>
+      <button class="ch-sugg" onclick="sendSugg(this)">Tech under ₹2000?</button>
+      <button class="ch-sugg" onclick="sendSugg(this)">Top rated products</button>
+      <button class="ch-sugg" onclick="sendSugg(this)">Gift ideas?</button>
+    </div>
+
+    <div class="ch-footer">
+      <textarea id="chat-input" rows="1" placeholder="Ask me anything about our products…" oninput="autoResize(this)" onkeydown="handleChatKey(event)"></textarea>
+      <button id="chat-send" onclick="sendChatMessage()" aria-label="Send">
+        <i class="ti ti-send"></i>
+      </button>
+    </div>
+  </div>
+  <div class="chat-popup" id="chatPopup">
+
+    <div class="popup-msg">
+        👋 Hi there! <br>
+        Ask something about products,
+        shipping or recommendations.
+    </div>
+
+    <button onclick="closePopup()">
+        ×
+    </button>
+
+</div>
+
+
+  <script src="shopwave.js">  </script>
+</body>
+
+</html>
