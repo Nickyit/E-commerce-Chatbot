@@ -1184,11 +1184,11 @@
     #chat-send:disabled { background: #ddd; cursor: not-allowed; }
     #chat-send i { font-size: 17px; color: #fff; }
 
-    .chat-popup{
+.chat-popup{
 position:fixed;
 
-bottom:90px;
-right:20px;
+bottom:30px;
+right:80px;
 
 background:white;
 
@@ -1198,7 +1198,7 @@ border-radius:14px;
 
 box-shadow:0 5px 20px rgba(0,0,0,.2);
 
-width:250px;
+width:180px;
 
 display:flex;
 
@@ -1208,13 +1208,13 @@ align-items:flex-start;
 
 gap:10px;
 
-z-index:999;
+z-index: 999;
 
 animation:popupMove .5s ease;
 }
 
 .popup-msg{
-font-size:13px;
+font-size:11px;
 color:#333;
 line-height:1.5;
 }
