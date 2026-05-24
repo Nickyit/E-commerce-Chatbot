@@ -1,0 +1,25 @@
+[
+{
+"name":"Wireless Earbuds",
+"price":1499,
+"category":"Tech"
+},
+
+{
+"name":"Bluetooth Speaker",
+"price":1999,
+"category":"Tech"
+},
+
+{
+"name":"Running Shoes",
+"price":2499,
+"category":"Sports"
+},
+
+{
+"name":"Face Serum",
+"price":699,
+"category":"Beauty"
+}
+]
