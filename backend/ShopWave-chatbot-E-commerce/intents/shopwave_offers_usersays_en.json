@@ -1,0 +1,92 @@
+[
+  {
+    "id": "5bb52d72-b85d-4d33-a86c-3aac795856df",
+    "data": [
+      {
+        "text": "sale product",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "3f04fdd2-d4a3-4d24-bc47-464e4e6c6e96",
+    "data": [
+      {
+        "text": "show offer",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "d27ab0fe-c8bc-4cba-88bb-90cf76493f79",
+    "data": [
+      {
+        "text": "deals",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "43b9e5cf-9bb2-4487-8c38-224ec1ae8c19",
+    "data": [
+      {
+        "text": "today",
+        "meta": "@sys.date-time",
+        "alias": "date-time",
+        "userDefined": false
+      },
+      {
+        "text": " deal",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "245d4bad-bc7e-470d-a343-c0d41a8cec89",
+    "data": [
+      {
+        "text": "today",
+        "meta": "@sys.date-time",
+        "alias": "date-time",
+        "userDefined": false
+      },
+      {
+        "text": " offers",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "1d76764c-ed90-46f7-af81-fcfe2fe210d5",
+    "data": [
+      {
+        "text": "offers",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

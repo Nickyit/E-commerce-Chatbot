@@ -1,0 +1,35 @@
+{
+  "id": "aa4b1ac6-ef13-4b43-b123-92dfe80e4cc7",
+  "name": "ShoWave_Help",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "speech": [
+            "I can help with:\n\n🛒 Products\n\n❤️ Wishlist\n\n📦 Cart\n\n🚚 Shipping\n\n🔥 Offers\n\n💳 Payments"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

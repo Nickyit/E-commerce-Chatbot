@@ -1,0 +1,38 @@
+{
+  "id": "7e096bfa-cda0-4e78-b41b-219f426a6436",
+  "name": "Default Fallback Intent",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "input.unknown",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "speech": [
+            "Sorry, I couldn’t understand that.\n\nYou can ask me things like:\n\n🛒 Show tech products\n🔥 Best deals\n🎁 Recommend products\n🚚 Shipping help",
+            "I’m still learning ShopWave products 😊\n\nTry asking:\n\n• Tech under ₹2000\n• Sports items\n• Beauty products\n• Today offers",
+            "Hmm... I didn’t get that.\n\nNeed help with:\n\n🛍 Product search\n\n💰 Discounts\n\n⭐ Recommendations\n\n📦 Delivery information",
+            "Oops! That request is outside my current shopping skills.\n\nTry:\n\n“Show earbuds”\n\n“Recommend products”\n\n“Shipping details”"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": true,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

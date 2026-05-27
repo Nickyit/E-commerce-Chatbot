@@ -1,0 +1,28 @@
+[
+  {
+    "id": "b95fe2bc-1895-4b81-8f91-b73cbdc6f8d4",
+    "data": [
+      {
+        "text": "remove earbuds from cart",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "728f6652-bbe8-4d6a-a240-71264f2b87de",
+    "data": [
+      {
+        "text": "remove item from cart",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

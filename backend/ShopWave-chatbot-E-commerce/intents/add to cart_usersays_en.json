@@ -1,0 +1,80 @@
+[
+  {
+    "id": "eb52067c-099a-4f26-bd27-33e34e3c02a4",
+    "data": [
+      {
+        "text": "add product",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "dcd74ab0-f118-4807-af2c-4baf86c4716f",
+    "data": [
+      {
+        "text": "save in cart",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "09a73191-a688-46b0-969b-ab6f31b0bcc1",
+    "data": [
+      {
+        "text": "add speaker",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "1aba688b-063e-4240-86f7-2efd00e65c08",
+    "data": [
+      {
+        "text": "add earbuds to cart",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "a0f09940-a68b-4764-8c81-387af738b516",
+    "data": [
+      {
+        "text": "add this item",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "b6baaf62-7277-405a-aa5c-573dd94a8062",
+    "data": [
+      {
+        "text": "add to cart",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

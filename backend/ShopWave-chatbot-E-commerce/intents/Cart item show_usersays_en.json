@@ -1,0 +1,41 @@
+[
+  {
+    "id": "4b64778d-28d1-4eda-bc1d-386edf983520",
+    "data": [
+      {
+        "text": "cart added",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "3968256a-819e-4b5d-9910-31bbec2a3852",
+    "data": [
+      {
+        "text": "show cart item",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "f44ce652-c5f1-4fad-8128-d2d8ca5b9954",
+    "data": [
+      {
+        "text": "Cart item",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

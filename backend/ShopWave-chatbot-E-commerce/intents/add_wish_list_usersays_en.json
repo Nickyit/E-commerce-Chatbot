@@ -1,0 +1,80 @@
+[
+  {
+    "id": "23e0c7f0-7102-48bb-a8ba-41c59a96a910",
+    "data": [
+      {
+        "text": "wishlist serum",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "11f1eac9-5bad-4930-9052-0dfe3d713c1b",
+    "data": [
+      {
+        "text": "like earbuds",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "3e23c10d-0b8d-4360-a2a8-7dd216cbacb3",
+    "data": [
+      {
+        "text": "put item",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "576eb065-de88-4f55-8f2a-478d7db0d77c",
+    "data": [
+      {
+        "text": "save",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "9b996e1d-35c5-41c4-ad83-2888f5da3adc",
+    "data": [
+      {
+        "text": "save this product",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "904b8ea2-c79b-4228-af7e-0d73a8ba56ad",
+    "data": [
+      {
+        "text": "add to wishlist",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

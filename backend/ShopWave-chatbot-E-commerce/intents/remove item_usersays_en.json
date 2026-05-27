@@ -1,0 +1,54 @@
+[
+  {
+    "id": "d0ef4e4f-e123-41ca-b409-c1ecf6b27524",
+    "data": [
+      {
+        "text": "delete item",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "44aec513-f67b-4460-b930-2499d132ff84",
+    "data": [
+      {
+        "text": "remove from wishlist",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "61738300-51af-4206-bbaf-bb8152562717",
+    "data": [
+      {
+        "text": "remove earbuds",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "499a7d0f-c3fe-4218-bd79-27c2b5fe67fc",
+    "data": [
+      {
+        "text": "clear wishlist",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "7ac5fdef-56ff-4aae-88dc-74732c7ea2d9",
+    "data": [
+      {
+        "text": "empty wishlist",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "08f0daae-89c2-45d0-9ad7-6a90d973f364",
+    "data": [
+      {
+        "text": "view wishlist",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "656f645a-592b-471a-90a6-e2c035ba4285",
+    "data": [
+      {
+        "text": "open wishlist",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "9e2ca353-f398-4518-8470-8c3cffc4774a",
+    "data": [
+      {
+        "text": "wishlist",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "230180df-ad7b-49aa-8c7b-9af26b291d30",
+    "data": [
+      {
+        "text": "show wish list",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

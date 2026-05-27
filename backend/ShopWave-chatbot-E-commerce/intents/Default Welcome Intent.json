@@ -1,0 +1,42 @@
+{
+  "id": "b44fb163-5bbe-40bd-9e9a-e71fe62ec62e",
+  "name": "Default Welcome Intent",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "input.welcome",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "speech": [
+            "👋 Welcome to ShoWave!\n\nI can help you with:\n\n🛒 Product search\n🔥 Latest offers\n🎁 Recommendations\n🚚 Shipping questions\n\nTry:\n“Show tech products”",
+            "Hi there 👋\n\nNeed help shopping today?\n\nYou can ask:\n\n• Best deals\n• Tech under ₹2000\n• Beauty products\n• Sports items",
+            "Welcome to ShoWave Assistant ✨\n\nI’m here to help you explore products, offers and recommendations.\n\nTry saying:\n\n“Recommend products”",
+            "Hey 👋\n\nShoWave assistant is ready.\n\nAsk me:\n\n🛍 Find products\n💰 Show offers\n📦 Shipping help\n⭐ Recommendations"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [
+    {
+      "name": "WELCOME"
+    }
+  ],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}
